@@ -1,18 +1,22 @@
 # Prova Finale Ingegneria del Software 2023
 #### This project is a digitalized version of the "My Shelfie" board game.
 
+#### Group Project for the "Ingegneria del software" course at Politecnico di Milano (Professor San Pietro).
+
+#### Final mark 29/30
+
 | Functionality             |                                                        State                                                        |
 |:--------------------------|:-------------------------------------------------------------------------------------------------------------------:|
-| Basic rules               |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| Complete rules            |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| CLI                       |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| Socket                    |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| RMI                       |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| GUI                       |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| Multiple games            |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| Disconnections            |                           ![#c5f015](https://via.placeholder.com/15/008000/000000?text=+)                           |
-| Persistence               |                                  ![#c5f015](https://placehold.it/15/f03c15/f03c15)                                  |
-| Chat                      |                                  ![#c5f015](https://placehold.it/15/f03c15/f03c15)                                  |
+| Basic rules               |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| Complete rules            |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| CLI                       |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| Socket                    |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| RMI                       |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| GUI                       |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| Multiple games            |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| Disconnections            |                           ![#c5f015](https://dummyimage.com/20x20/28a745/ffffff.png&text=%E2%9C%94)                 |
+| Persistence               |                           ![#c5f015](https://dummyimage.com/20x20/dc3545/ffffff.png&text=%E2%9C%96)                 |
+| Chat                      |                           ![#c5f015](https://dummyimage.com/20x20/dc3545/ffffff.png&text=%E2%9C%96)                 |
 
 
 <!--
